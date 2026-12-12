@@ -8,7 +8,7 @@
     "api-spec": "*",
     "core": "*",
     "uuid": "^14.0.3",
-    "@aws-sdk/util-dynamodb": "^3.996.9"
+    "@aws-sdk/util-dynamodb": "^3.996.10"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164"

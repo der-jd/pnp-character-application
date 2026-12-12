@@ -6,7 +6,7 @@
   "type": "module",
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.1183.0",
-    "@aws-sdk/lib-dynamodb": "^3.1183.0",
+    "@aws-sdk/lib-dynamodb": "^3.1187.0",
     "jsonwebtoken": "^9.0.3",
     "api-spec": "*",
     "zod": "^4.6.7"
