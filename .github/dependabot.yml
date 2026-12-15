@@ -9,6 +9,10 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    # Dependabot proposes a version only once it has been public this long, so a
+    # compromised release is likely caught and pulled before it is merged.
+    cooldown:
+      default-days: 5
     groups:
       npm-version-updates:
         applies-to: "version-updates"
