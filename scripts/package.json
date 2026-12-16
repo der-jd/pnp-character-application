@@ -10,7 +10,7 @@
     "convert-character-xml": "tsx convert-character-xml.ts"
   },
   "devDependencies": {
-    "@aws-sdk/util-dynamodb": "^3.996.9",
+    "@aws-sdk/util-dynamodb": "^3.996.10",
     "@eslint/js": "^10.0.0",
     "@types/node": "^26.6.11",
     "@types/unidecode": "^1.1.0",
@@ -22,9 +22,9 @@
     "ts-node": "^10.9.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "unidecode": "^1.1.0",
     "xml2js": "^0.6.2",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   }
 }
