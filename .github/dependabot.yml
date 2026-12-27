@@ -18,3 +18,7 @@ updates:
         applies-to: "version-updates"
         patterns:
           - "*"
+        # Majors stay out of the group, so each gets a pull request of its own.
+        update-types:
+          - "minor"
+          - "patch"
